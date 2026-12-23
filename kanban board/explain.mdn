@@ -1,0 +1,18 @@
+1. dragstart
+   
+   Store the dragged card's ID using setData().
+2. dragover
+   
+   Allow the browser to accept the drop.
+3. dragenter
+   
+   Add the over class to highlight the list.
+4. dragleave
+   
+   Remove the highlighting when leaving.
+5. drop
+   
+   Retrieve the ID, find the card and move it using appendChild().
+6. dragend (optional)
+   
+   Dragging operation finishes. 
